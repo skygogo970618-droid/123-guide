@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import Home from "./Home.tsx";
-import Quiz from './components/Quiz';
+import Quiz from "./components/Quiz.tsx";
+// 
 import Results from './components/Results';
 
 type ViewState = 'landing' | 'quiz' | 'results';
